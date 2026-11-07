@@ -2189,5 +2189,203 @@
    "Andrew Ng",
    "Jeff Dean Google"
   ]
+ },
+ {
+  "slug": "discord-failed-moba-game",
+  "type": "origin",
+  "region": "global",
+  "subject": "Discord",
+  "angle": "Jason Citron had already sold OpenFeint for about $104 million. His next studio, Hammer & Chisel, made a mobile battle game called Fates Forever that flopped, so the team turned the voice chat they had built for gamers into Discord in 2015. In 2021 they turned down acquisition talks with Microsoft reported at more than $10 billion.",
+  "images": [
+   "Jason Citron",
+   "Discord logo"
+  ]
+ },
+ {
+  "slug": "palmer-luckey-garage-vr-2-billion",
+  "type": "origin",
+  "region": "global",
+  "subject": "Palmer Luckey",
+  "angle": "As a teenager, Palmer Luckey built VR headset prototypes in his parents' garage in Long Beach. The Oculus Rift Kickstarter in 2012 raised about $2.4 million, and less than two years later Facebook bought Oculus for about $2 billion. Luckey was later pushed out of Facebook and went on to found the defence company Anduril.",
+  "images": [
+   "Palmer Luckey",
+   "Oculus Rift development kit"
+  ]
+ },
+ {
+  "slug": "chung-ju-yung-runaway-to-hyundai",
+  "type": "origin",
+  "region": "global",
+  "subject": "Chung Ju-yung",
+  "angle": "A poor farmer's son ran away from home several times, worked at a rice store, and ran a car repair shop that burned down. He went on to build Hyundai, winning shipbuilding orders before his shipyard even existed. In 1998 he walked 1,001 cattle across the DMZ into North Korea.",
+  "images": [
+   "Chung Ju-yung",
+   "Hyundai Heavy Industries Ulsan shipyard"
+  ]
+ },
+ {
+  "slug": "matsushita-light-socket-250-year-plan",
+  "type": "origin",
+  "region": "global",
+  "subject": "Kōnosuke Matsushita",
+  "angle": "In 1918 a 23-year-old with almost no schooling started making an improved light socket with his wife and brother-in-law in a small Osaka house. That business became Panasonic. He later set out a 250-year company mission and became known in Japan as the 'god of management'.",
+  "images": [
+   "Konosuke Matsushita",
+   "Panasonic museum Osaka"
+  ]
+ },
+ {
+  "slug": "notch-minecraft-2-5-billion",
+  "type": "origin",
+  "region": "global",
+  "subject": "Markus Persson",
+  "angle": "A Swedish programmer built Minecraft mostly alone as a side project in 2009 and sold it in alpha for a few euros. In 2014 Microsoft bought Mojang for $2.5 billion, and Persson left the company afterwards.",
+  "images": [
+   "Markus Persson",
+   "Minecraft"
+  ]
+ },
+ {
+  "slug": "doordash-stanford-students-delivered-themselves",
+  "type": "origin",
+  "region": "global",
+  "subject": "DoorDash",
+  "angle": "In 2013 four Stanford students launched PaloAltoDelivery.com, a simple page with PDF menus and their own phone numbers, and did the deliveries themselves. It got into Y Combinator and became the largest food delivery company in the US.",
+  "images": [
+   "Tony Xu DoorDash",
+   "DoorDash delivery"
+  ]
+ },
+ {
+  "slug": "shiv-nadar-hcl-calculators",
+  "type": "origin",
+  "region": "india",
+  "subject": "Shiv Nadar",
+  "angle": "In 1976 Shiv Nadar and five colleagues left DCM and started HCL in a Delhi barsati with about ₹1.87 lakh, first selling calculators and then building Indian microcomputers. HCL grew into a global IT giant, and Nadar became one of India's biggest philanthropists.",
+  "images": [
+   "Shiv Nadar",
+   "HCL Technologies Noida campus"
+  ]
+ },
+ {
+  "slug": "iacocca-fired-then-saved-chrysler",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Lee Iacocca",
+  "angle": "Iacocca was the father of the Mustang, yet Henry Ford II fired him in 1978, reportedly saying 'Sometimes you just don't like somebody.' He then took over a nearly bankrupt Chrysler, won $1.5 billion in US federal loan guarantees, took a $1 salary, and paid the loans back years early.",
+  "images": [
+   "Lee Iacocca",
+   "Chrysler K-car"
+  ]
+ },
+ {
+  "slug": "southwest-sold-a-plane-10-minute-turn",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Southwest Airlines",
+  "angle": "Southwest was founded on an idea sketched on a napkin and fought years of lawsuits from rival airlines before it could fly. In 1972, short of cash, it had to sell one of its four planes. To keep the same schedule with three, it invented the 10-minute turnaround, which became the core of its low-cost model.",
+  "images": [
+   "Herb Kelleher",
+   "Southwest Airlines Boeing 737"
+  ]
+ },
+ {
+  "slug": "maruti-800-lottery-car",
+  "type": "turning-point",
+  "region": "india",
+  "subject": "Maruti 800",
+  "angle": "In December 1983 Indira Gandhi handed the keys of the first Maruti 800 to Harpal Singh, who had won them in a lottery. The government–Suzuki joint venture's small car, priced at about ₹47,500, ended decades of waiting lists for the Ambassador and Fiat and put India on wheels.",
+  "images": [
+   "Maruti 800",
+   "Maruti 800 first car Harpal Singh"
+  ]
+ },
+ {
+  "slug": "bushnell-passed-on-a-third-of-apple",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Nolan Bushnell",
+  "angle": "Nolan Bushnell, Atari's founder, gave young Steve Jobs a job. Later he reportedly turned down a third of Apple for $50,000. He sold Atari to Warner for $28 million and then started Chuck E. Cheese.",
+  "images": [
+   "Nolan Bushnell",
+   "Atari Pong arcade cabinet"
+  ]
+ },
+ {
+  "slug": "wrigley-gum-was-a-freebie",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Wrigley Company",
+  "angle": "William Wrigley Jr. sold soap and then baking powder, giving away chewing gum as a free extra with each order. The gum turned out to be more popular than the products, so in the 1890s he switched to selling gum and built one of the world's biggest confectionery brands through heavy advertising.",
+  "images": [
+   "William Wrigley Jr.",
+   "Wrigley Building Chicago"
+  ]
+ },
+ {
+  "slug": "napster-19-year-old-vs-music-industry",
+  "type": "failure",
+  "region": "global",
+  "subject": "Napster",
+  "angle": "In 1999 Shawn Fanning, then 19, built a peer-to-peer music sharing service that reached tens of millions of users within about two years. Metallica and the record labels sued, and a court shut Napster down in 2001. It still changed how the whole industry distributed music.",
+  "images": [
+   "Shawn Fanning",
+   "Napster logo"
+  ]
+ },
+ {
+  "slug": "general-magic-smartphone-too-early",
+  "type": "failure",
+  "region": "global",
+  "subject": "General Magic",
+  "angle": "General Magic was spun out of Apple in 1990 to build a handheld communicator, essentially a smartphone, years before the iPhone. Its IPO stock price doubled on the first day, and then the company collapsed. Its alumni included Tony Fadell, who led the iPod and iPhone hardware, and Andy Rubin, who co-founded Android.",
+  "images": [
+   "General Magic Magic Cap device",
+   "Tony Fadell"
+  ]
+ },
+ {
+  "slug": "harshad-mehta-big-bull-1992",
+  "type": "failure",
+  "region": "india",
+  "subject": "Harshad Mehta",
+  "angle": "Harshad Mehta, nicknamed the 'Big Bull' of Dalal Street, used bank receipts to siphon roughly ₹4,000 crore from the banking system into stocks. When journalist Sucheta Dalal exposed the scam in 1992, the market crashed. The case led to major reforms at SEBI, and the 2020 series Scam 1992 retold it.",
+  "images": [
+   "Harshad Mehta",
+   "Bombay Stock Exchange building"
+  ]
+ },
+ {
+  "slug": "frank-javice-fake-users-jpmorgan",
+  "type": "failure",
+  "region": "global",
+  "subject": "Charlie Javice",
+  "angle": "In 2021 JPMorgan paid $175 million for Frank, a student-aid startup that claimed more than 4 million users. It actually had only a few hundred thousand, and Javice had a data scientist generate a list of fake customers to back up the number. She was convicted of fraud in 2025.",
+  "images": [
+   "Charlie Javice",
+   "JPMorgan Chase headquarters"
+  ]
+ },
+ {
+  "slug": "mycin-beat-doctors-never-used",
+  "type": "ai-history",
+  "region": "global",
+  "subject": "Mycin",
+  "angle": "Mycin was a rule-based expert system built at Stanford in the 1970s to diagnose blood infections. In evaluations it did as well as, or better than, infectious-disease experts, but it was never used in hospitals because of legal and ethical concerns.",
+  "images": [
+   "Edward Shortliffe",
+   "Stanford University Medical Center"
+  ]
+ },
+ {
+  "slug": "lamda-engineer-said-its-sentient",
+  "type": "ai-history",
+  "region": "global",
+  "subject": "LaMDA",
+  "angle": "In 2022 Google engineer Blake Lemoine published his chats with the LaMDA chatbot and claimed it was sentient and had feelings. Google put him on leave and then fired him, months before ChatGPT made chatbots mainstream.",
+  "images": [
+   "Blake Lemoine",
+   "Googleplex Mountain View"
+  ]
  }
 ]
