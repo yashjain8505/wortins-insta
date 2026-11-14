@@ -2387,5 +2387,159 @@
    "Blake Lemoine",
    "Googleplex Mountain View"
   ]
+ },
+ {
+  "slug": "ebay-broken-laser-pointer",
+  "type": "origin",
+  "region": "global",
+  "subject": "EBay",
+  "angle": "Pierre Omidyar started AuctionWeb as a weekend project in 1995. One of the first items sold was a broken laser pointer that went for $14.83. When Omidyar asked the buyer why, he was told they collected broken laser pointers.",
+  "images": [
+   "Pierre Omidyar",
+   "eBay headquarters San Jose"
+  ]
+ },
+ {
+  "slug": "tsmc-morris-chang-at-56",
+  "type": "origin",
+  "region": "global",
+  "subject": "Morris Chang",
+  "angle": "Morris Chang was passed over for the top job at Texas Instruments. At 56 he moved to Taiwan and founded TSMC in 1987 on a model everyone doubted: a chip company that only manufactures chips other companies design. TSMC became one of the most important companies in the world.",
+  "images": [
+   "Morris Chang",
+   "TSMC fab Hsinchu"
+  ]
+ },
+ {
+  "slug": "ben-jerrys-5-dollar-course",
+  "type": "origin",
+  "region": "global",
+  "subject": "Ben & Jerry's",
+  "angle": "Two childhood friends split the cost of a $5 correspondence course in ice-cream making and opened a scoop shop in a renovated gas station in Burlington, Vermont, in 1978. Unilever bought the company in 2000 for about $326 million.",
+  "images": [
+   "Ben Cohen Jerry Greenfield",
+   "Ben & Jerry's Burlington gas station"
+  ]
+ },
+ {
+  "slug": "hershey-failed-candy-businesses",
+  "type": "origin",
+  "region": "global",
+  "subject": "Milton S. Hershey",
+  "angle": "Milton Hershey's early candy businesses in Philadelphia and New York both failed and left him close to broke. He built a caramel company, sold it for $1 million in 1900, and put the money into milk chocolate and a whole company town.",
+  "images": [
+   "Milton S. Hershey",
+   "Hershey Pennsylvania chocolate factory"
+  ]
+ },
+ {
+  "slug": "coca-cola-pemberton-sold-for-little",
+  "type": "origin",
+  "region": "global",
+  "subject": "John Stith Pemberton",
+  "angle": "John Pemberton was a Confederate veteran with a morphine addiction who mixed up a tonic in Atlanta in 1886. He sold off the rights to Coca-Cola for very little before he died broke two years later.",
+  "images": [
+   "John Stith Pemberton",
+   "early Coca-Cola advertisement"
+  ]
+ },
+ {
+  "slug": "barbie-ruth-handler-paper-dolls",
+  "type": "origin",
+  "region": "global",
+  "subject": "Ruth Handler",
+  "angle": "Ruth Handler watched her daughter Barbara play with grown-up paper dolls. She pushed Mattel's male executives to make an adult-bodied doll, which they said would never sell. Barbie launched in 1959 and sold about 350,000 in its first year.",
+  "images": [
+   "Ruth Handler",
+   "Barbie 1959 doll"
+  ]
+ },
+ {
+  "slug": "aadhaar-billion-ids-nilekani",
+  "type": "turning-point",
+  "region": "india",
+  "subject": "Aadhaar",
+  "angle": "Infosys co-founder Nandan Nilekani left the company to build a biometric ID for every Indian. Aadhaar went from its first number in 2010 to more than a billion enrolments, and its rails made India Stack possible.",
+  "images": [
+   "Nandan Nilekani",
+   "Aadhaar card"
+  ]
+ },
+ {
+  "slug": "starbucks-closed-7100-stores",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Starbucks",
+  "angle": "When Howard Schultz came back as CEO in 2008, he closed more than 7,000 US stores for an afternoon to retrain baristas on making espresso. He did it during a crisis in which the brand had lost its way.",
+  "images": [
+   "Starbucks store 2008",
+   "Howard Schultz"
+  ]
+ },
+ {
+  "slug": "harley-davidson-buyback-near-death",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Harley-Davidson",
+  "angle": "In 1981, 13 executives bought Harley-Davidson back from AMF. Japanese rivals and quality problems then pushed the company to within days of bankruptcy in 1985 before it recovered. Harley also asked for, and later gave back, tariff protection against Japanese bikes.",
+  "images": [
+   "Harley-Davidson factory York",
+   "vintage Harley-Davidson motorcycle"
+  ]
+ },
+ {
+  "slug": "continental-worst-to-first",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Gordon Bethune",
+  "angle": "Continental Airlines had been through two bankruptcies and ranked last in every metric. Gordon Bethune turned it around, partly by paying every employee $65 each month the airline finished in the top five for on-time arrivals. He also burned the old rule book in a parking lot.",
+  "images": [
+   "Gordon Bethune",
+   "Continental Airlines Boeing"
+  ]
+ },
+ {
+  "slug": "mulally-mortgaged-ford",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Alan Mulally",
+  "angle": "Alan Mulally came from Boeing to run Ford in 2006 and borrowed about $23.6 billion by putting up nearly everything Ford owned as collateral, including the blue oval logo. That money is why Ford was the only Detroit carmaker that did not need a government bailout in 2009.",
+  "images": [
+   "Alan Mulally",
+   "Ford Motor Company headquarters Dearborn"
+  ]
+ },
+ {
+  "slug": "jet-airways-grounded-2019",
+  "type": "failure",
+  "region": "india",
+  "subject": "Jet Airways",
+  "angle": "Naresh Goyal's Jet Airways was once India's biggest private airline. Debt and losses grounded it overnight in April 2019, leaving about 16,000 employees without pay, and attempts to revive it later failed.",
+  "images": [
+   "Jet Airways Boeing 777",
+   "Naresh Goyal"
+  ]
+ },
+ {
+  "slug": "lehman-158-year-collapse",
+  "type": "failure",
+  "region": "global",
+  "subject": "Bankruptcy of Lehman Brothers",
+  "angle": "Lehman Brothers was a 158-year-old investment bank that filed in September 2008 with more than $600 billion in assets. It is the largest bankruptcy in US history, and it set off the global financial crisis.",
+  "images": [
+   "Lehman Brothers headquarters 2008",
+   "Richard Fuld"
+  ]
+ },
+ {
+  "slug": "volkswagen-defeat-device",
+  "type": "failure",
+  "region": "global",
+  "subject": "Volkswagen emissions scandal",
+  "angle": "Volkswagen put software in about 11 million diesel cars that detected when they were being tested and cut emissions only then. A small university study exposed it in 2015, and the scandal cost VW more than $30 billion.",
+  "images": [
+   "Volkswagen Wolfsburg headquarters",
+   "Volkswagen TDI engine"
+  ]
  }
 ]
