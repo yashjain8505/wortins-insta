@@ -2541,5 +2541,148 @@
    "Volkswagen Wolfsburg headquarters",
    "Volkswagen TDI engine"
   ]
+ },
+ {
+  "slug": "pinterest-tote-pivot",
+  "type": "origin",
+  "region": "global",
+  "subject": "Pinterest",
+  "angle": "Ben Silbermann's first app, Tote, a mobile shopping catalogue, flopped. Pinterest grew slowly at first, and he personally wrote to early users and courted design bloggers until it took off.",
+  "images": [
+   "Ben Silbermann",
+   "Pinterest headquarters"
+  ]
+ },
+ {
+  "slug": "zappos-photographed-shoes-in-stores",
+  "type": "origin",
+  "region": "global",
+  "subject": "Zappos",
+  "angle": "In 1999 Nick Swinmurn tested demand by photographing shoes in local stores and buying them at full price whenever someone ordered online. Tony Hsieh came in as investor and CEO, and Amazon bought Zappos in 2009 for about $1.2 billion.",
+  "images": [
+   "Zappos headquarters Las Vegas",
+   "Tony Hsieh"
+  ]
+ },
+ {
+  "slug": "sun-microsystems-stanford-network",
+  "type": "origin",
+  "region": "global",
+  "subject": "Sun Microsystems",
+  "angle": "Four people in their twenties, Vinod Khosla, Andy Bechtolsheim, Scott McNealy and Bill Joy, started Sun in 1982 around a workstation built for the Stanford University Network (the name SUN). It grew into a giant of the dot-com era, and Oracle bought it in 2010.",
+  "images": [
+   "Sun Microsystems campus",
+   "Vinod Khosla"
+  ]
+ },
+ {
+  "slug": "xiaomi-lei-jun-at-40",
+  "type": "origin",
+  "region": "global",
+  "subject": "Xiaomi",
+  "angle": "Lei Jun was already a wealthy software veteran when he started Xiaomi at 40 in 2010. Xiaomi first shipped MIUI, a modified version of Android, and then sold phones online in flash sales with almost no marketing. Within four years it was China's top smartphone seller.",
+  "images": [
+   "Lei Jun",
+   "Xiaomi store"
+  ]
+ },
+ {
+  "slug": "indigo-100-planes-before-flying",
+  "type": "turning-point",
+  "region": "india",
+  "subject": "IndiGo",
+  "angle": "At the 2005 Paris Air Show, Rahul Bhatia and Rakesh Gangwal ordered 100 Airbus A320s for an airline that had not flown a single flight. The no-frills, on-time strategy that followed made IndiGo India's largest airline.",
+  "images": [
+   "IndiGo Airbus A320",
+   "Rahul Bhatia IndiGo"
+  ]
+ },
+ {
+  "slug": "gorilla-glass-jobs-six-weeks",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Gorilla Glass",
+  "angle": "Weeks before the iPhone launched, Steve Jobs demanded scratch-proof glass. Corning revived Chemcor, a strengthened glass it had shelved in the 1960s, and went into mass production in record time. Gorilla Glass then went into billions of devices.",
+  "images": [
+   "Corning Gorilla Glass",
+   "Corning Incorporated headquarters"
+  ]
+ },
+ {
+  "slug": "fortnite-battle-royale-two-months",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Fortnite Battle Royale",
+  "angle": "Epic's Fortnite Save the World was struggling. After PUBG took off, Epic built a free battle-royale mode in about two months in 2017, and it reached more than 125 million players within a year.",
+  "images": [
+   "Fortnite Battle Royale",
+   "Epic Games headquarters"
+  ]
+ },
+ {
+  "slug": "musk-twitter-44-billion",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Acquisition of Twitter by Elon Musk",
+  "angle": "Musk offered $44 billion for Twitter in 2022, tried to back out, and was pushed to close by a lawsuit. He then walked in carrying a sink, cut about half the staff and renamed the company X.",
+  "images": [
+   "Elon Musk Twitter headquarters",
+   "Twitter headquarters San Francisco"
+  ]
+ },
+ {
+  "slug": "blackberry-50-percent-to-zero",
+  "type": "failure",
+  "region": "global",
+  "subject": "BlackBerry Limited",
+  "angle": "BlackBerry once held about half the US smartphone market, and its co-CEOs dismissed the iPhone's touchscreen and weak battery. In less than a decade its share fell to almost zero, and the company stopped making phones.",
+  "images": [
+   "BlackBerry Bold",
+   "BlackBerry headquarters Waterloo"
+  ]
+ },
+ {
+  "slug": "broadcast-com-yahoo-5-7-billion",
+  "type": "failure",
+  "region": "global",
+  "subject": "Broadcast.com",
+  "angle": "In 1999 Yahoo paid about $5.7 billion in stock for Mark Cuban's internet radio and streaming company. Yahoo let it fade, and it is often cited as one of the worst deals of the dot-com era.",
+  "images": [
+   "Mark Cuban",
+   "Yahoo headquarters Sunnyvale"
+  ]
+ },
+ {
+  "slug": "siri-sri-spinoff-jobs-call",
+  "type": "ai-history",
+  "region": "global",
+  "subject": "Siri",
+  "angle": "Siri came out of a DARPA-funded AI project at SRI International. Steve Jobs personally called the founders weeks after their app launched, and Apple bought it for about $200 million in 2010 and put it in the iPhone 4S.",
+  "images": [
+   "Siri iPhone 4S",
+   "SRI International"
+  ]
+ },
+ {
+  "slug": "libratus-poker-pros",
+  "type": "ai-history",
+  "region": "global",
+  "subject": "Libratus",
+  "angle": "In 2017 Carnegie Mellon's Libratus played four top poker pros over 120,000 hands of no-limit Texas hold'em and won about $1.7 million in chips. That was a game where bluffing and hidden information had been thought to protect humans.",
+  "images": [
+   "Libratus poker Carnegie Mellon",
+   "Tuomas Sandholm"
+  ]
+ },
+ {
+  "slug": "sophia-robot-citizenship",
+  "type": "ai-history",
+  "region": "global",
+  "subject": "Sophia (robot)",
+  "angle": "In 2017 Saudi Arabia granted citizenship to Sophia, a humanoid robot from Hanson Robotics. It was the first robot given citizenship anywhere, even though AI researchers called it closer to a puppet than a mind.",
+  "images": [
+   "Sophia robot Hanson Robotics",
+   "David Hanson robotics"
+  ]
  }
 ]
