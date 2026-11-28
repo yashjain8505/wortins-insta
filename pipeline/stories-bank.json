@@ -2684,5 +2684,170 @@
    "Sophia robot Hanson Robotics",
    "David Hanson robotics"
   ]
+ },
+ {
+  "slug": "oyo-ritesh-agarwal-thiel-dropout",
+  "type": "origin",
+  "region": "india",
+  "subject": "Ritesh Agarwal",
+  "angle": "A teenager from Odisha skipped college, stayed in budget hotels across India and started Oravel Stays. A $100,000 Thiel Fellowship at 19 helped him turn it into OYO, which became one of the world's biggest hotel chains by room count.",
+  "images": [
+   "Ritesh Agarwal OYO",
+   "OYO Rooms hotel"
+  ]
+ },
+ {
+  "slug": "bisleri-bought-for-4-lakh",
+  "type": "origin",
+  "region": "india",
+  "subject": "Bisleri",
+  "angle": "Bottled water seemed absurd in 1969 India, but Ramesh Chauhan's Parle bought the small Bisleri brand for about ₹4 lakh and built it into a name so common that Indians use it to mean bottled water.",
+  "images": [
+   "Bisleri bottle",
+   "Ramesh Chauhan Parle"
+  ]
+ },
+ {
+  "slug": "bloomberg-fired-from-salomon",
+  "type": "origin",
+  "region": "global",
+  "subject": "Michael Bloomberg",
+  "angle": "Salomon Brothers pushed Michael Bloomberg out in 1981 with a payout of about $10 million. He used it to build a financial data terminal, and Bloomberg L.P. grew into a business that made him one of the richest people in the world.",
+  "images": [
+   "Michael Bloomberg",
+   "Bloomberg Terminal"
+  ]
+ },
+ {
+  "slug": "midjourney-no-vc-tiny-team",
+  "type": "origin",
+  "region": "global",
+  "subject": "Midjourney",
+  "angle": "David Holz, co-founder of Leap Motion, launched Midjourney through a Discord server with a very small team and no venture capital. It reportedly brought in hundreds of millions in revenue while staying self-funded.",
+  "images": [
+   "David Holz Midjourney",
+   "Midjourney generated image"
+  ]
+ },
+ {
+  "slug": "gopro-shell-necklaces-van",
+  "type": "origin",
+  "region": "global",
+  "subject": "GoPro",
+  "angle": "After his earlier startup failed, Nick Woodman sold shell necklaces from his VW van to pay for a wrist strap that would let surfers film themselves. GoPro became the action camera brand and went public in 2014.",
+  "images": [
+   "Nick Woodman",
+   "GoPro camera"
+  ]
+ },
+ {
+  "slug": "chobani-closed-kraft-plant",
+  "type": "origin",
+  "region": "global",
+  "subject": "Chobani",
+  "angle": "In 2005 Turkish immigrant Hamdi Ulukaya used a small-business loan to buy a yogurt factory Kraft had closed. Chobani became America's best-selling Greek yogurt, and he later gave employees shares in the company.",
+  "images": [
+   "Hamdi Ulukaya",
+   "Chobani yogurt"
+  ]
+ },
+ {
+  "slug": "blogger-pyra-ran-out-of-money",
+  "type": "origin",
+  "region": "global",
+  "subject": "Blogger (service)",
+  "angle": "Pyra Labs ran out of money after the dot-com crash. The staff left, and Evan Williams kept Blogger running nearly alone until Google bought it in 2003. Williams later co-founded Twitter.",
+  "images": [
+   "Evan Williams Blogger",
+   "Blogger logo"
+  ]
+ },
+ {
+  "slug": "snapchat-rejected-3-billion",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Snapchat",
+  "angle": "Evan Spiegel's disappearing-photo app began as Picaboo, a Stanford class project. In 2013, at 23, he turned down a reported $3 billion cash offer from Facebook. Snap later went public valued at around $24 billion.",
+  "images": [
+   "Evan Spiegel",
+   "Snapchat logo"
+  ]
+ },
+ {
+  "slug": "cafe-coffee-day-debt-turnaround",
+  "type": "turning-point",
+  "region": "india",
+  "subject": "Café Coffee Day",
+  "angle": "India's biggest coffee chain was buried under about ₹7,000 crore of debt after founder V. G. Siddhartha died in 2019. His wife Malavika Hegde took over as CEO and cut the debt down sharply.",
+  "images": [
+   "Café Coffee Day outlet",
+   "Malavika Hegde"
+  ]
+ },
+ {
+  "slug": "durov-forced-out-of-vk-built-telegram",
+  "type": "turning-point",
+  "region": "global",
+  "subject": "Pavel Durov",
+  "angle": "Pavel Durov built VK, Russia's biggest social network, then refused government demands to hand over user data. He was forced out, left Russia and built Telegram, which grew to hundreds of millions of users. He was arrested in France in 2024.",
+  "images": [
+   "Pavel Durov",
+   "Telegram logo"
+  ]
+ },
+ {
+  "slug": "vine-six-seconds-shut-down",
+  "type": "failure",
+  "region": "global",
+  "subject": "Vine (service)",
+  "angle": "Twitter bought the six-second video app Vine before it even launched, for a reported $30 million. Vine created a generation of creators, then lost them to Instagram and YouTube, and Twitter shut it down in 2016, just before TikTok took off.",
+  "images": [
+   "Vine app logo",
+   "Vine service"
+  ]
+ },
+ {
+  "slug": "amazon-fire-phone-170m-writedown",
+  "type": "failure",
+  "region": "global",
+  "subject": "Fire Phone",
+  "angle": "Bezos personally pushed Amazon's 2014 Fire Phone and its 3D 'Dynamic Perspective' screen. It flopped within months, and Amazon wrote down about $170 million of unsold inventory.",
+  "images": [
+   "Amazon Fire Phone",
+   "Jeff Bezos Fire Phone launch"
+  ]
+ },
+ {
+  "slug": "ozy-media-fake-youtube-call",
+  "type": "failure",
+  "region": "global",
+  "subject": "Ozy Media",
+  "angle": "While pitching Goldman Sachs, Ozy's co-founder Samir Rao pretended to be a YouTube executive on a call. After the New York Times exposed it in 2021, the much-hyped media startup collapsed within days, and founder Carlos Watson was later convicted of fraud.",
+  "images": [
+   "Carlos Watson Ozy",
+   "Ozy Media"
+  ]
+ },
+ {
+  "slug": "stability-ai-stable-diffusion-chaos",
+  "type": "failure",
+  "region": "global",
+  "subject": "Stability AI",
+  "angle": "Stability AI released Stable Diffusion in 2022 and was valued at about $1 billion. It then burned through cash, lost key researchers, and saw founder Emad Mostaque resign in 2024 amid unpaid bills and questions about his claims.",
+  "images": [
+   "Emad Mostaque",
+   "Stable Diffusion"
+  ]
+ },
+ {
+  "slug": "openai-five-beat-dota-champions",
+  "type": "ai-history",
+  "region": "global",
+  "subject": "OpenAI Five",
+  "angle": "OpenAI's bots played about 180 years' worth of Dota 2 against themselves every day. In 2019 they beat world champions OG, the first time an AI beat esports world champions.",
+  "images": [
+   "OpenAI Five Dota 2",
+   "The International Dota 2"
+  ]
  }
 ]
